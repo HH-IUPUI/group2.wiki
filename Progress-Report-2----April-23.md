@@ -1,1 +1,4 @@
 Our group is still working on the CSS of our contribution. On Friday, April 23, we met as a group to discuss changes to the CSS and consolidate the different stylesheets in Github. Our discussion helped us determine that separate stylesheets will need to be made to accommodate the additional grid features for the homepage and individual country pages.  While reviewing our group's work, we also determined a need to make some changes to our website's content. As a group, we'll be working on interconnecting our separate country pages with more textual analysis and hyperlinks. Additional information/features will be added to the homepage to help with the site navigation.
+
+***
+Nice work, group 2. Are there any issues I can help with? I have been following along as you work. Thanks for the report. -- William
